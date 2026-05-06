@@ -1,0 +1,873 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetLove Landing</title>
+    <link rel="icon" type="image/png" href="images/paw.png">
+    <link rel="stylesheet" href="style.css" />
+
+
+
+    <!-- ===== OPEN GRAPH (Facebook, Zalo, Messenger) ===== -->
+    <meta property="og:title" content="PetLove - Chăm sóc thú cưng chuyên nghiệp">
+    <meta property="og:description" content="Giảm 30% cho khách hàng mới. Đặt lịch ngay hôm nay!">
+    <meta property="og:image" content="https://yuuyung99.github.io/PetLove/images/link.png">
+    <meta property="og:url" content="https://yuuyung99.github.io/PetLove/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="PetLove">
+
+    <!-- ===== TWITTER (optional nhưng nên có) ===== -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PetLove - Pet Care & Spa">
+    <meta name="twitter:description" content="Chăm sóc thú cưng tận tâm như gia đình">
+    <meta name="twitter:image" content="https://yuuyung99.github.io/PetLove/images/link.png">
+
+
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-inner">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="images/paw.png" alt="PetLove">
+                <div class="logo-text">
+                    <span class="brand">PetLove</span>
+                    <span class="sub">Pet Care & Spa</span>
+                </div>
+            </div>
+
+            <!-- HOTLINE -->
+            <a href="tel:0901234567" class="hotline" onclick="trackCall()">
+                <span class="icon">📞</span>
+                <div>
+                    <small>Hotline 24/7</small>
+                    <strong>0901 234 567</strong>
+                </div>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container hero-wrap">
+
+            <!-- LEFT -->
+            <div class="hero-content">
+                <p class="tag">DỊCH VỤ CHĂM SÓC THÚ CƯNG CAO CẤP</p>
+
+                <h1>
+                    Nơi thú cưng của bạn <br>
+                    được chăm sóc như <span>VIP 👑</span>
+                </h1>
+
+                <p class="desc">
+                    Dịch vụ Spa - Grooming -<br class="mobile-break">
+                    Khách sạn thú cưng cao cấp, an toàn tuyệt đối, theo dõi 24/7
+                </p>
+                <div class="hero-stats">
+
+                    <div class="stat">
+                        <div class="icon">
+                            <img src="images/tc.png" alt="">
+                        </div>
+                        <div>
+                            <strong>5000+</strong>
+                            <p>Thú cưng đã phục vụ</p>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="icon">
+                            <img src="images/tc2.png" alt="">
+                        </div>
+                        <div>
+                            <strong>Bác sĩ thú y</strong>
+                            <p>Kiểm tra sức khỏe định kỳ</p>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="icon">
+                            <img src="images/tc3.png" alt="">
+                        </div>
+                        <div>
+                            <strong>Camera 24/7</strong>
+                            <p>Theo dõi trực tiếp mọi lúc</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-cta">Đặt lịch ngay</a>
+                </div>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="hero-image">
+                <img src="images/meo.png" alt="cat">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro">
+        <div class="container">
+            <div class="intro-box">
+
+                <!-- Cột 1 -->
+                <div class="intro-col">
+                    <div class="intro-head">
+                        <div class="intro-icon">
+                            <img src="images/intro3.png" alt="">
+                        </div>
+
+                        <div class="intro-content">
+                            <h4>Bạn đang lo lắng khi phải xa thú cưng của mình?</h4>
+                            <p>Sợ thú cưng bị đối xử tệ khi gửi</p>
+                            <p>Không có thời gian chăm sóc</p>
+                            <p>Lo lắng về vệ sinh & sức khỏe</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột 2 -->
+                <div class="intro-col">
+                    <div class="intro-head">
+                        <div class="intro-icon">
+                            <img src="images/intro2.png" alt="">
+                        </div>
+
+                        <div class="intro-content">
+                            <h4>Bạn không thể yên tâm khi thú cưng ở nhà một mình...</h4>
+                            <p>Công việc bận rộn khiến bạn không thể chăm sóc mỗi ngày</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột 3 -->
+                <div class="intro-col">
+                    <div class="intro-head">
+                        <div class="intro-icon">
+                            <img src="images/intro1.png" alt="">
+                        </div>
+
+                        <div class="intro-content">
+                            <h4>Giải pháp từ PetLove</h4>
+                            <p>Chăm sóc an toàn – sạch sẽ – yêu thương như gia đình</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- SERVICES -->
+    <section class="services">
+        <div class="container">
+
+            <div class="services-header">
+                <span>DỊCH VỤ CỦA CHÚNG TÔI</span>
+                <h2>Dịch vụ chăm sóc thú cưng <span>chuyên nghiệp</span></h2>
+            </div>
+
+            <div class="swiper services-swiper">
+                <div class="swiper-wrapper">
+
+                    <!-- 1 -->
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-img">
+                                <img src="images/sv1.jpg" alt="">
+                            </div>
+                            <div class="service-content">
+                                <h3>Grooming & Spa</h3>
+                                <p>Tắm, cắt tỉa, vệ sinh chuyên sâu cho thú cưng.</p>
+                                <a href="#contact" class="btn-book">Đặt lịch ngay</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-img">
+                                <img src="images/sv2.jpg" alt="">
+                            </div>
+                            <div class="service-content">
+                                <h3>Khách sạn thú cưng</h3>
+                                <p>Phòng riêng, camera 24/7, chăm sóc tận tình.</p>
+                                <a href="#contact" class="btn-book">Đặt lịch ngay</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-img">
+                                <img src="images/sv3.jpg" alt="">
+                            </div>
+                            <div class="service-content">
+                                <h3>Chăm sóc sức khỏe</h3>
+                                <p>Khám định kỳ, tư vấn dinh dưỡng chuyên sâu.</p>
+                                <a href="#contact" class="btn-book">Đặt lịch ngay</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4 -->
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-img">
+                                <img src="images/sv4.jpg" alt="">
+                            </div>
+                            <div class="service-content">
+                                <h3>Chăm sóc tại nhà</h3>
+                                <p>Dịch vụ tận nơi tiện lợi cho khách hàng bận rộn.</p>
+                                <a href="#contact" class="btn-book">Đặt lịch ngay</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5 -->
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-img">
+                                <img src="images/sv5.jpg" alt="">
+                            </div>
+                            <div class="service-content">
+                                <h3>Huấn luyện thú cưng</h3>
+                                <p>Dạy kỹ năng cơ bản, cải thiện hành vi.</p>
+                                <a href="#contact" class="btn-book">Đặt lịch ngay</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- pagination -->
+                <!--<div class="swiper-pagination"></div>-->
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <!-- WHY -->
+    <section class="why">
+        <div class="container">
+
+            <div class="why-header">
+                <span>TẠI SAO CHỌN CHÚNG TÔI</span>
+                <h2>Vì sao khách hàng tin tưởng PetLove?</h2>
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-item">
+                    <div class="icon">
+                        <img src="images/why1.png" alt="">
+                    </div>
+                    <h4>Nhân viên chuyên nghiệp</h4>
+                    <p>Đội ngũ yêu thú cưng, giàu kinh nghiệm chăm sóc</p>
+                </div>
+
+                <div class="why-item">
+                    <div class="icon">
+                        <img src="images/why2.png" alt="">
+                    </div>
+                    <h4>Không gian sạch sẽ</h4>
+                    <p>Đảm bảo vệ sinh và an toàn tuyệt đối</p>
+                </div>
+
+                <div class="why-item">
+                    <div class="icon">
+                        <img src="images/why3.png" alt="">
+                    </div>
+                    <h4>Sản phẩm cao cấp</h4>
+                    <p>Sử dụng mỹ phẩm & thiết bị chất lượng cao</p>
+                </div>
+
+                <div class="why-item">
+                    <div class="icon">
+                        <img src="images/why4.png" alt="">
+                    </div>
+                    <h4>Cam kết minh bạch</h4>
+                    <p>Quy trình rõ ràng, có theo dõi trực tiếp</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ĐÁNH GIÁ KHÁCH HÀNG -->
+    <section class="testimonials">
+        <div class="container">
+
+            <div class="testi-header">
+                <span>KHÁCH HÀNG NÓI GÌ</span>
+                <h2>Đánh giá từ khách hàng của PetLove</h2>
+            </div>
+
+            <div class="swiper testiSwiper">
+                <div class="swiper-wrapper">
+
+                    <!-- ITEM 1 -->
+                    <div class="swiper-slide">
+                        <div class="testi-card">
+                            <div class="stars">★★★★★</div>
+                            <p>
+                                Dịch vụ rất tốt, nhân viên thân thiện. Bé nhà mình được chăm sóc rất kỹ và sạch sẽ.
+                            </p>
+
+                            <div class="user">
+                                <img src="images/user1.jpg" alt="">
+                                <div>
+                                    <h4>Nguyễn Minh Anh</h4>
+                                    <span>Khách hàng</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 2 -->
+                    <div class="swiper-slide">
+                        <div class="testi-card">
+                            <div class="stars">★★★★★</div>
+                            <p>
+                                Lần đầu trải nghiệm nhưng rất hài lòng. Không gian sạch, có camera nên rất yên tâm.
+                            </p>
+
+                            <div class="user">
+                                <img src="images/user2.jpg" alt="">
+                                <div>
+                                    <h4>Trần Quốc Bảo</h4>
+                                    <span>Khách hàng</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 3 -->
+                    <div class="swiper-slide">
+                        <div class="testi-card">
+                            <div class="stars">★★★★★</div>
+                            <p>
+                                Bé nhà mình đi về thơm lắm luôn 😆 Nhân viên tư vấn nhiệt tình, sẽ quay lại.
+                            </p>
+
+                            <div class="user">
+                                <img src="images/user3.jpg" alt="">
+                                <div>
+                                    <h4>Lê Thanh Hương</h4>
+                                    <span>Khách hàng</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ITEM 4 -->
+                    <div class="swiper-slide">
+                        <div class="testi-card">
+                            <div class="stars">★★★★★</div>
+                            <p>
+                                Giá hợp lý, dịch vụ chuyên nghiệp. Bé cưng của mình rất thích.
+                            </p>
+
+                            <div class="user">
+                                <img src="images/user4.jpg" alt="">
+                                <div>
+                                    <h4>Phạm Hoàng Nam</h4>
+                                    <span>Khách hàng</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testi-card">
+                            <div class="stars">★★★★★</div>
+                            <p>
+                                Giá hợp lý, dịch vụ chuyên nghiệp. Bé cưng của mình rất thích.
+                            </p>
+
+                            <div class="user">
+                                <img src="images/user5.jpg" alt="">
+                                <div>
+                                    <h4>Thanh Dung</h4>
+                                    <span>Khách hàng</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- dots -->
+                <!--<div class="swiper-pagination"></div>-->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROMO -->
+    <section class="promo">
+        <div class="promo-box">
+
+            <!-- LEFT -->
+            <div class="promo-left">
+                <img src="images/promo.png" alt="Pet">
+            </div>
+
+            <!-- CENTER -->
+            <div class="promo-center">
+                <span class="promo-badge">🎁 Ưu đãi giới hạn</span>
+
+                <h3>Ưu đãi hấp dẫn cho khách hàng mới</h3>
+
+                <h2>
+                    Giảm ngay <span class="highlight">30%</span><br>
+                    cho tất cả dịch vụ
+                </h2>
+
+                <p class="promo-sub">
+                    Chăm sóc thú cưng chuẩn Spa – An toàn – Yêu thương như gia đình ❤️
+                </p>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="promo-right">
+
+                <div class="promo-benefits">
+                    <div class="benefit-item">
+                        <span class="icon">✔</span>
+                        <p>Tặng 1 lần kiểm tra sức khỏe miễn phí</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <span class="icon">✔</span>
+                        <p>Miễn phí đưa đón trong bán kính 5km</p>
+                    </div>
+                </div>
+
+                <div class="countdown-box">
+                    ⏰ Ưu đãi còn:
+                    <div id="timer">00:00:00</div>
+                </div>
+
+                <a href="#contact" class="btn-promo">Đặt lịch ngay</a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process">
+        <div class="container">
+
+            <div class="process-header">
+                <span>Quy trình sử dụng dịch vụ</span>
+                <h2>Đơn giản - Nhanh chóng - Tiện lợi</h2>
+            </div>
+
+            <div class="process-list">
+
+                <!-- Step 1 -->
+                <div class="process-item">
+                    <img src="images/pro1.png" alt="">
+                    <div class="text">
+                        <h4>Đặt lịch</h4>
+                        <p>Đặt lịch online hoặc qua hotline</p>
+                    </div>
+                </div>
+
+                <div class="arrow">></div>
+
+                <!-- Step 2 -->
+                <div class="process-item">
+                    <img src="images/bus.png" alt="">
+                    <div class="text">
+                        <h4>Đưa đón thú cưng</h4>
+                        <p>Đưa bé đến hoặc sử dụng dịch vụ đưa đón tận nơi</p>
+                    </div>
+                </div>
+
+                <div class="arrow">></div>
+
+                <!-- Step 3 -->
+                <div class="process-item">
+                    <img src="images/care.png" alt="">
+                    <div class="text">
+                        <h4>Chăm sóc & Theo dõi</h4>
+                        <p>Chăm sóc theo liệu trình và theo dõi qua camera</p>
+                    </div>
+                </div>
+
+                <div class="arrow">></div>
+
+                <!-- Step 4 -->
+                <div class="process-item">
+                    <img src="images/pro2.png" alt="">
+                    <div class="text">
+                        <h4>Nhận bé yêu</h4>
+                        <p>Nhận lại thú cưng sạch sẽ, vui vè và khỏe mạnh</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <div class="contact-bg"></div>
+        <div class="container">
+
+            <div class="contact-wrapper">
+
+                <!-- LEFT -->
+                <div class="contact-left">
+                    <span>Liên hệ nhanh</span>
+                    <h2>Đặt lịch chăm sóc thú cưng</h2>
+                    <p>Chỉ mất 30 giây – PetLove sẽ gọi lại ngay cho bạn</p>
+
+                    <ul>
+                        <li>✔ Gọi lại trong 5 phút</li>
+                        <li>✔ Hỗ trợ đưa đón tận nơi</li>
+                        <li>✔ Ưu đãi 30% cho khách mới</li>
+                    </ul>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="contact-right">
+                    <form class="contact-form">
+
+                        <input type="text" name="name" placeholder="Họ và tên" required>
+
+                        <input type="tel"
+                               name="phone"
+                               placeholder="Số điện thoại"
+                               required
+                               pattern="^(0[3|5|7|8|9])[0-9]{8}$"
+                               title="SĐT gồm 10 số, bắt đầu bằng 03,05,07,08,09" />
+
+                        <select name="pet">
+                            <option value="">Loại thú cưng</option>
+                            <option value="Chó">Chó</option>
+                            <option value="Mèo">Mèo</option>
+                            <option value="Khác">Khác</option>
+                        </select>
+
+                        <select name="service">
+                            <option value="">Chọn dịch vụ</option>
+                            <option value="Tắm & Spa">Tắm & Spa</option>
+                            <option value="Cắt tỉa lông">Cắt tỉa lông</option>
+                            <option value="Vệ sinh tai - móng">Vệ sinh tai - móng</option>
+                        </select>
+
+                        <button type="submit">Đặt lịch ngay</button>
+
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-envato">
+
+        <!-- BACKGROUND GLOW -->
+        <div class="footer-glow"></div>
+
+        <div class="container">
+
+            <!-- MAIN GRID -->
+            <div class="footer-grid">
+
+                <!-- LOGO -->
+                <div class="footer-col">
+                    <h3 class="logo">
+                        PetLove<br><span>Pet Care & Spa</span>
+                    </h3>
+
+                    <p>
+                        Chăm sóc thú cưng chuẩn Spa cao cấp,
+                        tận tâm như gia đình.
+                    </p>
+
+                    <!-- SOCIAL -->
+                    <div class="footer-social">
+                        <a href="#">🌐</a>
+                        <a href="#">📘</a>
+                        <a href="#">📱</a>
+                    </div>
+                </div>
+
+                <!-- CONTACT -->
+                <div class="footer-col">
+                    <h4>Liên hệ</h4>
+                    <ul>
+                        <li>📞 0901 234 567</li>
+                        <li>📍 TP. Hồ Chí Minh</li>
+                        <li>⏰ 8:00 - 20:00</li>
+                    </ul>
+                </div>
+
+                <!-- SERVICES -->
+                <div class="footer-col">
+                    <h4>Dịch vụ</h4>
+                    <ul>
+                        <li>Tắm & Spa</li>
+                        <li>Cắt tỉa lông</li>
+                        <li>Vệ sinh tai - móng</li>
+                    </ul>
+                </div>
+
+                <!-- CTA BOX -->
+                <div class="footer-col footer-cta">
+                    <h4>Đặt lịch ngay</h4>
+                    <p>Nhận ưu đãi 30% hôm nay</p>
+
+                    <a href="#contact" class="btn-footer-envato">
+                        Đặt lịch ngay
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM -->
+            <div class="footer-bottom">
+                © 2026 PetLove. All rights reserved.
+            </div>
+
+        </div>
+    </footer>
+
+    <button id="backToTop">
+        ↑
+    </button>
+    <!-- Nút roll chạy lên đầu trang -->
+    <script>
+        const btn = document.getElementById("backToTop");
+
+        // Hiện nút khi scroll xuống
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 300) {
+                btn.classList.add("show");
+            } else {
+                btn.classList.remove("show");
+            }
+        });
+
+        // Click scroll lên đầu
+        btn.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+
+
+    <!-- Gửi dữ liệu lên Apps script -->
+    <script>
+        const form = document.querySelector(".contact-form");
+
+        form.addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData.entries());
+            // 🔥 VALIDATE SĐT
+            const phone = data.phone.trim();
+            const regex = /^(0[3|5|7|8|9])[0-9]{8}$/;
+
+            if (!regex.test(phone)) {
+                alert("Số điện thoại không hợp lệ!");
+                return;
+            }
+            try {
+                const res = await fetch("https://script.google.com/macros/s/AKfycbzbfOHnwN9O6C7hNLPV3NCfVLwD3qcLChEk6vdVKWM_9InakioEM3l06f2gC35I-ucg/exec", {
+                    method: "POST",
+                    body: JSON.stringify(data)
+                });
+
+                const result = await res.json();
+
+                if (result.status === "success") {
+                    alert("Đặt lịch thành công! 🎉");
+                    form.reset();
+                } else {
+                    alert("Lỗi: " + result.message);
+                }
+
+            } catch (err) {
+                alert("Không gửi được dữ liệu!");
+                console.error(err);
+            }
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- SERVICES Chạy slide swiper -->
+    <script>
+        new Swiper(".services-swiper", {
+            slidesPerView: 3,
+            spaceBetween: 25,
+            loop: true,
+
+            speed: 900, // 👈 tốc độ chuyển slide (càng cao càng mượt)
+
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+
+            grabCursor: true,
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+
+            breakpoints: {
+                0: {
+                    slidesPerView: 2,
+                    spaceBetween: 10
+                },
+                576: {
+                    slidesPerView: 2,
+                    spaceBetween: 15
+                },
+                992: {
+                    slidesPerView: 3,
+                    spaceBetween: 25
+                }
+            }
+        });
+    </script>
+    <!-- HEADER HOLINE -->
+    <script>
+        function trackCall() {
+            console.log("User clicked hotline");
+            // sau này gắn Facebook Pixel / Google Ads vào đây
+        }
+    </script>
+
+
+    <script src="script.js"></script>
+
+    <script>
+        document.querySelectorAll('.btn-cta').forEach(btn => {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const target = document.querySelector('#contact');
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+
+
+    <!-- ĐÁNH GIÁ KHÁCH HÀNG -->
+    <script>
+        const swiper = new Swiper(".testiSwiper", {
+            slidesPerView: 4,
+            spaceBetween: 20,
+            speed: 800,
+
+            loop: true,
+
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+
+            grabCursor: true,
+
+            autoHeight: false,              // 🔥 bắt buộc
+            watchSlidesProgress: true,      // 🔥 fix chiều cao
+
+            breakpoints: {
+                0: {
+                    slidesPerView: 2,
+                    spaceBetween: 10
+                },
+                576: {
+                    slidesPerView: 2,
+                    spaceBetween: 15
+                },
+                992: {
+                    slidesPerView: 3,
+                    spaceBetween: 25
+                }
+            }
+        });
+    </script>
+    <!-- PROMO -->
+    <script>
+        function startCountdown(duration) {
+            let timer = duration, hours, minutes, seconds;
+
+            setInterval(function () {
+                hours = Math.floor(timer / 3600);
+                minutes = Math.floor((timer % 3600) / 60);
+                seconds = timer % 60;
+
+                hours = hours < 10 ? "0" + hours : hours;
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                document.getElementById("timer").innerHTML =
+                    hours + ":" + minutes + ":" + seconds;
+
+                if (--timer < 0) {
+                    timer = 0;
+                }
+            }, 1000);
+        }
+
+        // chạy 24h (bạn đổi tùy ý)
+        startCountdown(24 * 60 * 60);
+    </script>
+
+    <script>
+        document.querySelectorAll('.btn-primary').forEach(btn => {
+            btn.addEventListener('click', function () {
+                document.querySelector('#contact').scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
